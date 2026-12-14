@@ -308,7 +308,7 @@ class CPUSchedulerApp(ctk.CTk):
         ctk.set_default_color_theme("blue")
         _configure_treeview_style()
 
-        self.title("CPU Scheduling Simulator")
+        self.title("CPU Scheduling Simulator(OS)")
         win_w = min(1260, max(940, self.winfo_screenwidth() - 60))
         win_h = min(780, max(620, self.winfo_screenheight() - 80))
         self.geometry(f"{win_w}x{win_h}")
@@ -357,7 +357,7 @@ class CPUSchedulerApp(ctk.CTk):
 
         ctk.CTkLabel(
             title_box,
-            text="CPU Scheduling Simulator",
+            text="CPU Scheduling Simulator(OS)",
             font=ctk.CTkFont(family="Segoe UI", size=19, weight="bold"),
             text_color=TEXT_PRIMARY,
         ).pack(side="left", padx=(0, 12))

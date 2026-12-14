@@ -1,10 +1,10 @@
-# CPU Scheduling Simulator
+# CPU Scheduling Simulator(OS)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-CustomTkinter-10B981)
 ![Tests](https://img.shields.io/badge/Tests-16%20Passed-22C55E)
 
-A modern desktop **CPU Scheduling Simulator** built in Python with **CustomTkinter** for simulating, visualizing, and comparing Operating System CPU scheduling algorithms in real time.
+A modern desktop **CPU Scheduling Simulator(OS)** built in Python with **CustomTkinter** for simulating, visualizing, and comparing Operating System CPU scheduling algorithms in real time.
 
 ---
 
@@ -50,7 +50,7 @@ A modern desktop **CPU Scheduling Simulator** built in Python with **CustomTkint
 ## Project Structure
 
 ```text
-OS_Project/
+CPU Scheduling Simulator(OS)/
 ├── assets/
 │   ├── main-simulator.png           # Main simulator screenshot
 │   ├── mlq-live-simulation.png      # Live MLQ simulation screenshot

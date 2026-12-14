@@ -1,5 +1,5 @@
 """
-Main entry point for the CPU Scheduling Simulator application.
+Main entry point for the CPU Scheduling Simulator(OS) application.
 """
 
 import os
