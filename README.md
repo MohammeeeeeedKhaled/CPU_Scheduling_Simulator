@@ -50,7 +50,7 @@ A modern desktop **CPU Scheduling Simulator(OS)** built in Python with **CustomT
 ## Project Structure
 
 ```text
-CPU Scheduling Simulator(OS)/
+CPU_Scheduling_Simulator/
 ├── assets/
 │   ├── main-simulator.png           # Main simulator screenshot
 │   ├── mlq-live-simulation.png      # Live MLQ simulation screenshot
@@ -80,8 +80,8 @@ CPU Scheduling Simulator(OS)/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/MohammeeeeeedKhaled/CPU_Scheduling_Simulator.git
+cd CPU_Scheduling_Simulator
 ```
 
 *(Or click **Code -> Download ZIP** on GitHub, extract the folder, and open a terminal inside it.)*
